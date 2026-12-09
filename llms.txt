@@ -1,0 +1,30 @@
+# Kristian Laddaran
+
+> Lead developer, technical director and AI orchestrator based in Manila, Philippines, working remotely. He builds fast, well-crafted websites and the AI-powered systems that help teams design, ship and scale them.
+
+He shapes what gets built, how it ships, and the AI systems that make teams faster. Recent work includes builds for teams in Australia and the US.
+
+## What he does
+
+- **Web development:** end-to-end WordPress engineering, from lean custom builds to complex commerce, integrations and migrations. His own lean custom theme boilerplate, complex WooCommerce customisation, plugin development, API integrations (Zapier, Make, GoHighLevel, MailerLite), hosting, domain and email migrations, and speed, security and deliverability.
+- **Search:** visibility across search engines and AI assistants, driven by measurement rather than guesswork. Technical SEO and Core Web Vitals, AI search visibility and structured data, analytics and conversion tracking, audits, baselines and reporting.
+- **Systems & AI:** AI-powered systems built from the ground up, and the orchestration that brings a whole team along. AI-powered internal systems, team-wide AI orchestration, agentic development and shared skills, and delivery operations from design to after-sales.
+
+## Tools
+
+- Builds with: WordPress, ACF, Tailwind, Next.js
+- Works with: Claude Code, agentic workflows, Obsidian
+
+## Selected work
+
+- Empower Wealth
+- Greenfish Marketing
+- Own Your IT
+- Business Class Transfers
+- Wasatch Ridge
+
+## Contact
+
+- Website: https://pringkr.github.io/kristianladd/
+- Get in touch: https://pringkr.github.io/kristianladd/#contact
+- Location: Manila, Philippines (available remotely)

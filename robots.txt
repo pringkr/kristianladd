@@ -1,0 +1,6 @@
+# Kristian Laddaran — portfolio
+# Everyone is welcome, search engines and AI assistants alike.
+User-agent: *
+Allow: /
+
+Sitemap: https://pringkr.github.io/kristianladd/sitemap.xml
